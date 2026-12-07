@@ -1,5 +1,5 @@
 # easy-make-graphs
-
+by using Plotly.js as a library
 made by claude
 
 # usage
