@@ -1,6 +1,6 @@
 # easy-make-graphs
-by using Plotly.js as a library
-made by claude
+    by using Plotly.js as a library
+    made by claude
 
 # usage
     <script src="https://cdn.jsdelivr.net/gh/justIan123/easy-make-graphs/plotly-easy.js"></script>
